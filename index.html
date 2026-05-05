@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plug & Play | Perfect Sound & Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* A subtle red glow effect for buttons */
+        .glow-red { box-shadow: 0 0 15px rgba(220, 38, 38, 0.5); }
+    </style>
+</head>
+<body class="bg-black text-white antialiased selection:bg-red-600 selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full top-0 bg-black/90 backdrop-blur-md z-50 border-b border-neutral-800 p-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            
+            <!-- LOGO SECTION START -->
+            <a href="#" class="flex items-center">
+                <!-- The Logo Image -->
+                <img src="client-logo.png" alt="Plug and Play Logo" class="h-10 md:h-12 w-auto object-contain">
+
+                <!-- The Company Name Text -->
+                <div class="text-xl md:text-2xl font-extrabold tracking-widest uppercase hidden sm:block">
+                    <span class="text-white">PLUG & </span><span class="text-red-600">PLAY</span>
+                </div>
+            </a>
+            <!-- LOGO SECTION END -->
+
+            <div class="mt-4 md:mt-0 space-x-8 text-sm font-medium text-gray-400">
+                <a href="#services" class="hover:text-white transition">Services</a>
+                <a href="#about" class="hover:text-white transition">About Us</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-40 pb-24 px-6 max-w-7xl mx-auto text-center border-b border-neutral-900">
+        <!-- Abstract Red Accent Background -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-64 bg-red-600/10 blur-[100px] -z-10"></div>
+        
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8">
+            Immersive <span class="text-red-600">Sound.</span> <br> Flawless <span class="text-white">Vision.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto font-light leading-relaxed mb-10">
+            Elevate your entertainment experience. We provide premium home theater setups, professional karaoke systems, and commercial audio-visual integration.
+        </p>
+        <a href="#contact" class="inline-block bg-red-600 text-white font-bold uppercase tracking-widest py-4 px-10 rounded hover:bg-red-700 transition glow-red">
+            Get a Free Consultation
+        </a>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase tracking-wide">Our Expertise</h2>
+            <div class="w-16 h-1 bg-red-600 mx-auto mt-4"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Service 1 -->
+            <div class="bg-neutral-900 border border-neutral-800 p-10 hover:border-red-600 transition duration-300 group">
+                <h3 class="text-xl font-bold mb-4 text-white group-hover:text-red-500 transition">Premium Home Theater</h3>
+                <p class="text-gray-400 font-light leading-relaxed">
+                    Transform your living room into a cinematic experience with crystal-clear surround sound and high-definition visual setups.
+                </p>
+            </div>
+            <!-- Service 2 -->
+            <div class="bg-neutral-900 border border-neutral-800 p-10 hover:border-red-600 transition duration-300 group">
+                <h3 class="text-xl font-bold mb-4 text-white group-hover:text-red-500 transition">Professional Karaoke</h3>
+                <p class="text-gray-400 font-light leading-relaxed">
+                    Top-tier KTV systems featuring extensive song libraries, studio-quality microphones, and powerful speakers for homes and businesses.
+                </p>
+            </div>
+            <!-- Service 3 -->
+            <div class="bg-neutral-900 border border-neutral-800 p-10 hover:border-red-600 transition duration-300 group">
+                <h3 class="text-xl font-bold mb-4 text-white group-hover:text-red-500 transition">Commercial AV Solutions</h3>
+                <p class="text-gray-400 font-light leading-relaxed">
+                    Reliable audio and visual installations for restaurants, meeting rooms, and event spaces to keep your audience engaged.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="bg-neutral-900 py-24 px-6 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            
+            <div>
+                <h2 class="text-4xl font-bold uppercase tracking-wide mb-6">Experience Perfection.</h2>
+                <p class="text-gray-400 text-lg font-light mb-10">
+                    Ready to upgrade your sound and vision? Visit our showroom or reach out to us on social media for tailored recommendations and pricing.
+                </p>
+                
+                <div class="space-y-6">
+                    <!-- Facebook Link -->
+                    <a href="https://www.facebook.com/p/Plug-and-Play-Perfect-Sound-Vision-Company-61555354384791/" target="_blank" class="flex items-center gap-4 bg-black border border-neutral-700 p-4 hover:border-red-600 transition">
+                        <div class="text-red-600 font-bold text-xl">FB</div>
+                        <div>
+                            <div class="font-bold text-white">Follow us on Facebook</div>
+                            <div class="text-sm text-gray-500">See our latest installations and products</div>
+                        </div>
+                    </a>
+                    
+                    <!-- Google Maps Link -->
+                    <a href="https://maps.app.goo.gl/zJpDKj84SVjRgm5W9" target="_blank" class="flex items-center gap-4 bg-black border border-neutral-700 p-4 hover:border-red-600 transition">
+                        <div class="text-red-600 font-bold text-xl">MAP</div>
+                        <div>
+                            <div class="font-bold text-white">Visit Our Location</div>
+                            <div class="text-sm text-gray-500">Get directions via Google Maps</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Visual Placeholder for Showroom/Equipment -->
+            <div class="relative h-96 bg-black border border-neutral-800 flex items-center justify-center overflow-hidden group">
+                <div class="absolute inset-0 bg-red-600/5 group-hover:bg-red-600/10 transition"></div>
+                <div class="text-center p-6">
+                    <div class="text-6xl mb-4">🔊</div>
+                    <div class="text-neutral-500 font-mono text-sm uppercase tracking-widest">Premium Audio Equipment</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 text-center border-t border-neutral-900 text-sm text-neutral-600">
+        <div class="max-w-7xl mx-auto">
+            &copy; 2026 Plug and Play Perfect Sound & Vision Company. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
